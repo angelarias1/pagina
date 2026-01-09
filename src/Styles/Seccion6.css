@@ -1,0 +1,100 @@
+.sec6 {
+  width: 100%;
+  background: #f2f2f2; /* fondo claro como screenshot */
+  padding: 70px 0 80px;
+}
+
+.sec6__inner {
+  width: min(1200px, 92%);
+  margin: 0 auto;
+  text-align: center;
+}
+
+/* título */
+.sec6__title {
+  margin: 0;
+  font-size: 34px;
+  letter-spacing: 1px;
+  font-weight: 500;
+  color: #9b8a63; /* dorado suave */
+}
+
+/* adorno */
+.sec6__ornament {
+  margin: 18px auto 40px;
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  opacity: 0.7;
+}
+
+.sec6__ornament--bottom {
+  margin: 48px auto 0;
+}
+
+.sec6__line {
+  width: 150px;
+  height: 1px;
+  background: #b9ab86;
+}
+
+.sec6__diamond {
+  width: 6px;
+  height: 6px;
+  background: #b9ab86;
+  transform: rotate(45deg);
+}
+
+/* video */
+.sec6__videoWrap {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+.sec6__video {
+  width: min(1060px, 100%);
+  aspect-ratio: 16 / 9;
+  background: #000;
+  display: block;
+  /* si quieres un look más “limpio” */
+  box-shadow: 0 18px 50px rgba(0, 0, 0, 0.16);
+}
+
+/* responsive */
+@media (max-width: 900px) {
+  .sec6 {
+    padding: 60px 0 70px;
+  }
+
+  .sec6__title {
+    font-size: 28px;
+  }
+
+  .sec6__line {
+    width: 120px;
+  }
+
+  .sec6__ornament {
+    margin: 16px auto 32px;
+  }
+
+  .sec6__ornament--bottom {
+    margin: 40px auto 0;
+  }
+}
+
+@media (max-width: 520px) {
+  .sec6 {
+    padding: 52px 0 60px;
+  }
+
+  .sec6__title {
+    font-size: 22px;
+    letter-spacing: 0.6px;
+  }
+
+  .sec6__line {
+    width: 90px;
+  }
+}

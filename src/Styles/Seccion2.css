@@ -1,0 +1,87 @@
+.sec2 {
+  width: 100%;
+  background: #f2f2f2;
+  padding: 60px 0 80px;
+}
+
+/* 🔥 AQUÍ ESTÁ LA CLAVE */
+.sec2__inner {
+  width: min(1100px, 90%); /* antes era muy ancho */
+  margin: 0 auto;
+  text-align: center;
+}
+
+/* Separador */
+.sec2__separator {
+  display: block;
+  margin: 0 auto 42px;
+  max-width: 420px; /* más discreto */
+  width: 90%;
+  opacity: 0.7;
+}
+
+.sec2__separator--bottom {
+  margin: 48px auto 0;
+}
+
+/* Grid */
+.sec2__grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 28px; /* menos espacio = más compacto */
+}
+
+/* Item */
+.sec2__item {
+  width: 100%;
+  overflow: hidden;
+}
+
+.sec2__item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.35s ease;
+}
+
+.sec2__item:hover img {
+  transform: scale(1.03);
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+@media (max-width: 1024px) {
+  .sec2__inner {
+    width: min(900px, 92%);
+  }
+
+  .sec2__grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 24px;
+  }
+}
+
+@media (max-width: 600px) {
+  .sec2 {
+    padding: 50px 0 60px;
+  }
+
+  .sec2__inner {
+    width: 92%;
+  }
+
+  .sec2__grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .sec2__separator {
+    margin-bottom: 34px;
+  }
+
+  .sec2__separator--bottom {
+    margin-top: 36px;
+  }
+}
